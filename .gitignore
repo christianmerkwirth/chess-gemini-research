@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.chess_state.json
+.test_chess_state.json
+results.csv
+extension-template/
+node_modules/

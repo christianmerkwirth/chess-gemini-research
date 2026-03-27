@@ -1,0 +1,11 @@
+{
+  "name": "chess-gemini",
+  "version": "0.1.0",
+  "tools": {
+    "get_legal_moves": "src/chess_gemini/tools.py",
+    "play_move": "src/chess_gemini/tools.py",
+    "get_opponent_move": "src/chess_gemini/tools.py",
+    "reset_game": "src/chess_gemini/tools.py",
+    "get_board_status": "src/chess_gemini/tools.py"
+  }
+}

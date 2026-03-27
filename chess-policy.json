@@ -1,0 +1,26 @@
+{
+  "name": "chess-policy",
+  "description": "Whitelist chess tools for faster execution",
+  "rules": [
+    {
+      "resource": "tool:play_move",
+      "action": "allow"
+    },
+    {
+      "resource": "tool:get_board_status",
+      "action": "allow"
+    },
+    {
+      "resource": "tool:get_legal_moves",
+      "action": "allow"
+    },
+    {
+      "resource": "tool:get_opponent_move",
+      "action": "allow"
+    },
+    {
+      "resource": "tool:reset_game",
+      "action": "allow"
+    }
+  ]
+}

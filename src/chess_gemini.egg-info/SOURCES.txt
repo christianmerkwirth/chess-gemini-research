@@ -1,0 +1,6 @@
+pyproject.toml
+src/chess_gemini.egg-info/PKG-INFO
+src/chess_gemini.egg-info/SOURCES.txt
+src/chess_gemini.egg-info/dependency_links.txt
+src/chess_gemini.egg-info/requires.txt
+src/chess_gemini.egg-info/top_level.txt
